@@ -1,3 +1,4 @@
+'''mermaid
 flowchart TB
  subgraph pubnet["Public"]
         gateway["Gateway - TLS termination"]
