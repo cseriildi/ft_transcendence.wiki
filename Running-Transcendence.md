@@ -1,5 +1,5 @@
 
-## Quick guide to running Transendence
+## Quick guide to running Transcendence
 
 ### 1. Generate certs:
 
