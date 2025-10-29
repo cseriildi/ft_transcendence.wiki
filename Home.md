@@ -9,4 +9,5 @@ Welcome to the ft_transcendence wiki!
 [Best practices for handling secrets and how to create certs](./Secrets-and-Cert-Management)
 
 [Short Description of the Safety Pipeline](./Secrets-Safety-Pipeline)
+
 [Routing Guide](./Routing-Guide)
