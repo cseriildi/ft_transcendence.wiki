@@ -12,7 +12,6 @@ This guide explains how the ft_transcendence project handles environment configu
   - [3. Local Development (npm run dev)](#3-local-development-npm-run-dev)
 - [Testing Each Mode](#testing-each-mode)
 - [Environment Variables Reference](#environment-variables-reference)
-- [Troubleshooting](#troubleshooting)
 
 ---
 
