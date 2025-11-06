@@ -11,3 +11,7 @@ Welcome to the ft_transcendence wiki!
 [Short Description of the Safety Pipeline](./Secrets-Safety-Pipeline)
 
 [Routing Guide](./Routing-Guide)
+
+# Enviroment
+
+[Enviroment Setup](./Enviroment-Setup)
